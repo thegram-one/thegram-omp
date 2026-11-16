@@ -11,4 +11,4 @@ Start with affected tests/build targets. Expand to shared-contract or project-wi
 
 For material security/trust, persistence/data-integrity, concurrency, public-contract or cross-component changes, run one independent read-only review with the `reviewer` agent in parallel with the final checks and fix what it establishes before the PR is marked ready. Trivial corrections and mechanical changes do not need one. Never present self-review as independent.
 
-Repeat passing checks only after a relevant change, failure or new finding. Describe the coverage actually run and any blockers. Paid live probes, host configuration changes and production access are not disposable local tests and retain their existing authorization boundaries.
+Repeat passing checks only after a relevant change, failure or new finding. Describe the coverage actually run and any blockers.
