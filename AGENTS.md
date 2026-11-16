@@ -17,4 +17,4 @@ Work freely and simply. The user defines the goal, constraints, and acceptance c
 - Clean up your own temp files, logs, and worktrees when done. Verify the paths are gone.
 - If a rule blocks the only way forward, take the nearest allowed action, state the deviation in one line, and keep going. Never end a turn without a deliverable.
 
-If this file conflicts with `RULES.md` rule 6 or `rule://kubernetes-deployment`, those win; every other conflict follows `RULES.md` rule 4.
+If this file conflicts with another rule, `RULES.md` rule 4 decides.
